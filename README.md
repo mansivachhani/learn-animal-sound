@@ -10,11 +10,12 @@ An interactive, kid-friendly web game where children tap animals to hear real an
 
 - Real animal audio clips (local assets)
 - Real animal photos on cards (with emoji fallback)
-- All animals shown on a single page
+- Category practice packs: All, Farm, Home, Birds, and Wild
+- Category-filtered animal cards
 - Tap-to-hear animal sounds
 - Listening challenge mode (guess the animal from sound)
 - Challenge hints that reveal the animal name's first letter and gently highlight its card
-- Category practice packs: All, Farm, Home, Birds, and Wild
+- Hint button that reveals the first letter and highlights the matching card
 - Progress panel with saved stars, current streak, best streak, and pack completion meter
 - Category-aware challenge and Animal Parade modes
 - Animal Parade mode (auto-play through all animals)
@@ -40,7 +41,7 @@ An interactive, kid-friendly web game where children tap animals to hear real an
   - Dark mode toggle with saved preference
 - Jungle/forest visual background
 - Continuous jungle ambience in the background, with a saved mute control
-- Score is used internally for rewards without taking up screen space
+- Visible progress panel for stars, current streak, best streak, and pack completion
 - Mobile-friendly touch interface
 
 ## Tech Stack
@@ -79,7 +80,7 @@ Note: using a local HTTP server is recommended for reliable audio playback.
 5. Tap `Hint` for the first letter and a gentle visual nudge when needed.
 6. Pick a category pack to focus on farm, home, bird, or wild animals.
 7. Tap `Animal Parade` to auto-play sounds from the active category.
-8. Build your guessed-animal tracker as children identify sounds correctly.
+8. Track correct guesses, streaks, stars, and pack completion in the progress panel.
 
 The first tap or key press enables audio in browsers that block autoplay.
 
